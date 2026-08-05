@@ -104,6 +104,8 @@ const Login = () => {
                             value={input.password}
                             name='password'
                             onChange={changeEventHandler}
+                            autoComplete="new-password"
+
                             placeholder=''
                         />
                         {errors.password && <p className="text-red-500 text-sm">{errors.password}</p>}

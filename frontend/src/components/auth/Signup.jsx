@@ -146,6 +146,8 @@ const res = await axios.post(`${USER_API_END_POINT}/register`, formData, {
                             value={input.password}
                             name='password'
                             onChange={changeEventHandler}
+                             autoComplete="new-password"
+
                         />
                     </div>
 
